@@ -6,6 +6,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.http.ResponseEntity;
 
+import org.springframework.transaction.annotation.Transactional;
 import pt.demo.beer.mappers.BeerMapper;
 import pt.demo.beer.records.BeerResponseRecord;
 import pt.demo.beer.entities.BeerEntity;
@@ -21,6 +22,7 @@ import java.util.List;
  */
 @Slf4j
 @Service
+@Transactional(readOnly = true)
 @RequiredArgsConstructor
 public class GetAllBeerService {
 
