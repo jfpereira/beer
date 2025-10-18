@@ -1,0 +1,42 @@
+<div class="container">
+  <h2>🍺 Gestão de Cervejas</h2>
+
+  <div class="section">
+    <h3>Adicionar Cerveja</h3>
+    <input [(ngModel)]="newBeer.name" placeholder="Nome" />
+    <input [(ngModel)]="newBeer.type" placeholder="Tipo" />
+    <button (click)="addBeer()">Adicionar</button>
+  </div>
+
+  <div class="section">
+    <h3>Procurar por ID</h3>
+    <input type="number" [(ngModel)]="searchId" placeholder="ID" />
+    <button (click)="searchBeer()">Procurar</button>
+
+    <div *ngIf="beerById">
+      <p><strong>ID:</strong> {{ beerById.idBeer }}</p>
+      <p><strong>Nome:</strong> {{ beerById.name }}</p>
+      <p><strong>Tipo:</strong> {{ beerById.type }}</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Lista de Cervejas</h3>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Tipo</th>
+        <th>Ações</th>
+      </tr>
+      <tr *ngFor="let beer of beers">
+        <td>{{ beer.idBeer }}</td>
+        <td>{{ beer.name }}</td>
+        <td>{{ beer.type }}</td>
+        <td><button (click)="deleteBeer(beer.idBeer!)">Eliminar</button></td>
+      </tr>
+    </table>
+  </div>
+
+  <p class="message">{{ message }}</p>
+</div>

@@ -8,6 +8,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestController;
 
+/**
+ * REST controller responsible for handling requests to retrieve a specific beer by its ID.
+ * <p>
+ * Provides an endpoint to fetch detailed information about a single beer.
+ */
 @RestController
 @RequiredArgsConstructor
 public class GetBeerByIdController {

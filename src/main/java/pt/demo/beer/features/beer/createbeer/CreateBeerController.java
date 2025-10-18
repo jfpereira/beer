@@ -8,6 +8,11 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
+/**
+ * REST controller responsible for handling HTTP requests related to beer creation.
+ * <p>
+ * Exposes an endpoint to create a new beer record in the system.
+ */
 @RestController
 @RequiredArgsConstructor
 public class CreateBeerController {

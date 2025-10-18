@@ -6,6 +6,11 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * REST controller responsible for handling beer deletion requests.
+ * <p>
+ * Provides an endpoint to delete a beer by its unique identifier.
+ */
 @RestController
 @RequiredArgsConstructor
 public class DeleteBeerController {

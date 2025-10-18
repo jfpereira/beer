@@ -9,6 +9,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
+/**
+ * REST controller responsible for handling requests to retrieve all beers.
+ * <p>
+ * Provides an endpoint to fetch a list of all available beers from the system.
+ */
 @RestController
 @RequiredArgsConstructor
 public class GetAllBeersController {
